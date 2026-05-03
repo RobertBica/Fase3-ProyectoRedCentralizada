@@ -1,9 +1,9 @@
 @echo off
 
-net use X: \\HOSPITALLAPLANA\Dep-Prensa
-net use Y: \\HOSPITALLAPLANA\Dep-Enfermeria
-net use Z: \\HOSPITALLAPLANA\Dep-Informatica
-net use W: \\HOSPITALLAPLANA\Dep-Formacion
+net use X: \\Master-hlaplana\Dep-Prensa /persistent:yes
+net use Y: \\Master-hlaplana\Dep-Enfermeria /persistent:yes
+net use Z: \\Master-hlaplana\Dep-Informatica /persistent:yes
+net use W: \\Master-hlaplana\Dep-Formacion /persistent:yes
 
 echo.
 echo Bienvenido %username%
